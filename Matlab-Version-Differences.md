@@ -1,5 +1,4 @@
-Two versions of TRANSVIZ exist due to the incompatibility of the new R2014b graphics engine with the older engine in R2014a.  The differences between each TRANSVIZ Matlab version are:
-
+Two versions of TRANSVIZ exist due to the incompatibility of the new R2014b graphics engine with the older engine in R2014a.  The differences between each TRANSVIZ Matlab version given below.
 
 ####R2014b:
 ![](https://raw.githubusercontent.com/metxchris/TRANSVIZ/master/images/R2014b.png)
