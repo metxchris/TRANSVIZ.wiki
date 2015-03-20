@@ -2,6 +2,8 @@
 
 The TRANSVIZ console mimics the traditional Matlab console, and has been designed mostly for debugging purposes.  Most Matlab commands can be entered into the console window.
 
+*Note:* The underlying Console code is a bit of a mess and needs cleaning up.
+
 ####Example Commands:
 * **whos** - Returns list of all structures used within TRANSVIZ.  These structs may be further explored and modified through the console (mostly for debugging purposes).
 ```Python
