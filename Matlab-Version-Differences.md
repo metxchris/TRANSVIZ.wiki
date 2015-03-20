@@ -10,4 +10,4 @@ Two versions of TRANSVIZ exist due to the incompatibility of the new R2014b grap
 ####R2014a:
 ![](https://raw.githubusercontent.com/metxchris/TRANSVIZ/master/images/R2014a.png)
  * Uses older graphics engine with limited capabilities and several glitches, as compared to the newer R2014b graphics engine.
- * Known Bug: OpenGL rendering will fail and produce no output for variables with either very large or very small magnitudes.  This rarely occurs though, and switching to painters mode fixes the issue.
+ * Known Bug: OpenGL rendering will fail and produce no output for variables with either very large or very small magnitudes.  This rarely occurs though, and switching the renderer to painters fixes the issue.
