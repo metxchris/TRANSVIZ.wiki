@@ -2,17 +2,17 @@
 
 TRANSVIZ has been optimized specifically for use with DII-D/NSTX TRANSP output.  Variables of Datatype ['single'](https://github.com/metxchris/TRANSVIZ/wiki/Variable-List) (standard variables) are formatted using the following tree-structure:
 
-> * Variables (1xN struct)
->  * Name (string)
->  * Dimensions (1x1 or 1x2 struct)
->    * Name (string)
->     * Length (double)
->     * Unlimited (boolean)
+* Variables (1xN struct)
+ * Name (string)
+ * Dimensions (1x1 or 1x2 struct)
+   * Name (string)
+    * Length (double)
+    * Unlimited (boolean)
 >  * Size (double)
->  * Datatype (string)
->  * Attributes (1x2 struct)
->    * Name (string)
->     * Value (string)
+ * Datatype (string)
+ * Attributes (1x2 struct)
+   * Name (string)
+    * Value (string)
 
 Variables of Datatype ['int8'](https://github.com/metxchris/TRANSVIZ/wiki/Pointer-List) (pointers), follow nearly the same tree-layout as above, except that the Attributes element is a 1x3 struct with the additional child-element 'Fct_Ids'.
 
