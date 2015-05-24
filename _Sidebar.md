@@ -12,6 +12,6 @@
 <br>[Pointer List](https://github.com/metxchris/TRANSVIZ/wiki/Pointer-List)
 <br>[Console](https://github.com/metxchris/TRANSVIZ/wiki/Console)
 
-1. Notes
+1. Appendix
 <br>[Variable Interpolation](https://github.com/metxchris/TRANSVIZ/wiki/Variable-Interpolation)
 <br>[Future Updates](https://github.com/metxchris/TRANSVIZ/wiki/Future-Updates)
