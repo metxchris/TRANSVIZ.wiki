@@ -8,7 +8,7 @@ TRANSVIZ has been optimized specifically for use with DII-D/NSTX TRANSP output. 
    * Name (string)
     * Length (double)
     * Unlimited (boolean)
->  * Size (double)
+ * Size (double)
  * Datatype (string)
  * Attributes (1x2 struct)
    * Name (string)
