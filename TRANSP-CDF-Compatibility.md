@@ -1,1 +1,19 @@
-...
+TRANSVIZ has been optimized for use with DII-D/NSTX TRANSP output.  This output formats variables of Datatype 'single' using the following tree format:
+
+> * Variables (1xN struct)
+>  * Name (string)
+>  * Dimensions (1x1 or 1x2 struct)
+>    * Name (string)
+>     * Length (double)
+>     * Unlimited (boolean)
+>  * Size (double)
+>  * Datatype (string)
+>  * Attributes (1x2 struct)
+>    * Name (string)
+>     * Value (string)
+
+Variables of Datatype 'int8' (pointers), follow nearly the same tree-structure as above, except that the Attributes element is a 1x3 struct with the additional child-element 'Fct_Ids'.
+
+Consequently, TRANSVIZ will produce errors for any TRANSP CDF that does not mirror this tree format. 
+
+In terms of balancing compatibility versus speed, the function that loads single variables could be rewritten using more general data extraction methods, but the variable and pointer lists would suffer greatly without the optimizations that have been applied.  Since it didn't make sense to write a program that only half-worked for other CDF formats, we decided to apply optimizations to both cases and focus our support on the DIII-D/NSTX tree structure.  Alternatively, it would be very straight-forward to modify TRANSVIZ to work with other data-tree formats.
