@@ -10,7 +10,7 @@ The Active CDF menu will allow you to manage variables from multiple CDF files a
 
 As an example, we can plot the electron density NE from each of the three different Run Id's displayed in the previous image.  In order to do this, we activate each of the three CDF's within the Active CDF menu in succession, where we load the NE variable for each CDF into a separate entry box:
 
-![Plotting from multiple CDF's](https://raw.githubusercontent.com/metxchris/TRANSVIZ/master/images/mutlicdfplot.png)
+![Plotting from multiple CDF's](https://raw.githubusercontent.com/metxchris/TRANSVIZ/master/images/multicdfplot.png)
 
 The Run Id for each plotted variable will appear in the legend of the plot, and the color of the line will correspond to the color of the plus symbol '+' located to the right of each loaded entry box.  Additionally, the CDF information for each loaded variable can be accessed by simply mousing-over each entry box, as shown above.
 
