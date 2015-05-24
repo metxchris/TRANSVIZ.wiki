@@ -14,4 +14,5 @@
 
 1. Appendix
 <br>[Variable Interpolation](https://github.com/metxchris/TRANSVIZ/wiki/Variable-Interpolation)
+<br>[NetCDF Notes](https://github.com/metxchris/TRANSVIZ/wiki/NetCDF-Notes)
 <br>[Future Updates](https://github.com/metxchris/TRANSVIZ/wiki/Future-Updates)
