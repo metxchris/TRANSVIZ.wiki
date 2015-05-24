@@ -1,4 +1,6 @@
-TRANSVIZ has been optimized for use with DII-D/NSTX TRANSP output.  This output formats variables of Datatype 'single' using the following tree format:
+**Note:** TRANSVIZ does not work with every different type of TRANSP CDF output.
+
+TRANSVIZ has been optimized specifically for use with DII-D/NSTX TRANSP output.  Variables within this output of Datatype 'single' are formatted using the following tree-structure:
 
 > * Variables (1xN struct)
 >  * Name (string)
@@ -12,7 +14,7 @@ TRANSVIZ has been optimized for use with DII-D/NSTX TRANSP output.  This output 
 >    * Name (string)
 >     * Value (string)
 
-Variables of Datatype 'int8' (pointers), follow nearly the same tree-structure as above, except that the Attributes element is a 1x3 struct with the additional child-element 'Fct_Ids'.
+Variables of Datatype 'int8' (pointers), follow nearly the same tree-layout as above, except that the Attributes element is a 1x3 struct with the additional child-element 'Fct_Ids'.
 
 Consequently, TRANSVIZ will produce errors for any TRANSP CDF that does not mirror this tree format. 
 
