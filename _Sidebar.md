@@ -6,8 +6,8 @@
 
 1. Features
 <br>[CDF Management](https://github.com/metxchris/TRANSVIZ/wiki/CDF-Management)
-<br>[Line Plots](https://github.com/metxchris/TRANSVIZ/wiki/Line-Plots)
-<br>[Surface Plots](https://github.com/metxchris/TRANSVIZ/wiki/Surface-Plots)
+<br>[Line Plotting](https://github.com/metxchris/TRANSVIZ/wiki/Line-Plotting)
+<br>[Surface Plotting](https://github.com/metxchris/TRANSVIZ/wiki/Surface-Plotting)
 <br>[Variable List](https://github.com/metxchris/TRANSVIZ/wiki/Variable-List)
 <br>[Pointer List](https://github.com/metxchris/TRANSVIZ/wiki/Pointer-List)
 <br>[Console](https://github.com/metxchris/TRANSVIZ/wiki/Console)
