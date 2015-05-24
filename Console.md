@@ -1,4 +1,4 @@
-The TRANSVIZ console mimics the traditional Matlab console, and has been designed mostly for debugging purposes.  Most Matlab commands can be entered into the console window.
+The TRANSVIZ console mimics the traditional Matlab console, and has been designed for debugging purposes.  Most Matlab commands can be entered into the console window.
 
 *Note:* The underlying Console code is a bit of a mess and needs cleaning up.
 
