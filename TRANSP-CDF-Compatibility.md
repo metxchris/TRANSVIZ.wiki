@@ -1,6 +1,6 @@
 **Note:** TRANSVIZ does not work with every different type of TRANSP CDF output.
 
-TRANSVIZ has been optimized specifically for use with DII-D/NSTX TRANSP output format.  Variables of Datatype ['single'](https://github.com/metxchris/TRANSVIZ/wiki/Variable-List) (standard variables) are formatted using the following tree-structure:
+TRANSVIZ has been optimized specifically for use with DII-D/NSTX TRANSP output format.  Variables of Datatype ['single'](https://github.com/metxchris/TRANSVIZ/wiki/Variable-List) (standard variables) are formatted using the following tree-structure (within finfo):
 
 * Variables (1xN struct)
  * Name (string)
