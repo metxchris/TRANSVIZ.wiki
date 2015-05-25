@@ -12,7 +12,7 @@ Variable data is always extracted using the varid/vardata commands listed above.
 
 
 
-Another strong method to extract CDF data (not used in TRANSVIZ though) is through the custom [netcdfobj](http://www.mathworks.com/matlabcentral/fileexchange/31615-netcdfobj-netcdf-made-easy/content/netcdfvar.m) function:
+Another strong method to extract CDF data (not used in TRANSVIZ though) is through the custom [netcdfobj](http://www.mathworks.com/matlabcentral/fileexchange/31615-netcdfobj-netcdf-made-easy/content/netcdfvar.m) function.  This method is good in that both the variable data and descriptors can be extracted in one swoop; the downside is that vectorized extraction methods don't seem to work with this function.
 
 ```matlab
 filePath = 'C:\Users\MetxChris\Documents\MATLAB\101391T25.CDF';
