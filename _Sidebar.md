@@ -12,7 +12,7 @@
 <br>[Pointer List](https://github.com/metxchris/TRANSVIZ/wiki/Pointer-List)
 <br>[Console](https://github.com/metxchris/TRANSVIZ/wiki/Console)
 
-1. Appendix
+1. Miscellaneous
 <br>[Variable Interpolation](https://github.com/metxchris/TRANSVIZ/wiki/Variable-Interpolation)
 <br>[NetCDF Notes](https://github.com/metxchris/TRANSVIZ/wiki/NetCDF-Notes)
 <br>[Future Updates](https://github.com/metxchris/TRANSVIZ/wiki/Future-Updates)
