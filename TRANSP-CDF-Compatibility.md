@@ -14,7 +14,7 @@ TRANSVIZ has been optimized specifically for use with DII-D/NSTX TRANSP output f
    * Name (string)
     * Value (string)
 
-Consequently, TRANSVIZ will produce errors for any TRANSP CDF that does not mirror this tree format. 
+Because of this specific data structuring, TRANSVIZ will produce errors for any TRANSP CDF that does not mirror this tree format. 
 
 Otherwise, variables of Datatype ['int8'](https://github.com/metxchris/TRANSVIZ/wiki/Pointer-List) (pointers), follow nearly the same tree-layout as above, except that the Attributes element is a 1x3 struct with the additional child-element 'Fct_Ids'.
 
